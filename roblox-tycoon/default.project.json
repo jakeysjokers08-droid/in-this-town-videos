@@ -1,0 +1,19 @@
+{
+  "name": "CandyFactoryTycoon",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {
+      "Ground": {
+        "$className": "Part",
+        "$properties": { "Size": [420, 2, 300], "Position": [0, -1, 0], "Anchored": true, "Color": [0.55, 0.85, 0.55], "Material": "Grass" }
+      },
+      "Spawn": {
+        "$className": "SpawnLocation",
+        "$properties": { "Size": [12, 1, 12], "Position": [0, 0.5, 0], "Anchored": true, "Color": [1, 0.55, 0.8], "Material": "SmoothPlastic" }
+      }
+    },
+    "ReplicatedStorage": { "Config": { "$path": "src/Config.luau" } },
+    "ServerScriptService": { "TycoonServer": { "$path": "src/TycoonServer.server.luau" } },
+    "StarterPlayer": { "StarterPlayerScripts": { "TycoonClient": { "$path": "src/TycoonClient.client.luau" } } }
+  }
+}
